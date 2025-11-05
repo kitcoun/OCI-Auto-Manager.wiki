@@ -2,5 +2,5 @@
 
 ## 内容
 
-- [创建免费实例OCI](docs/check-instances.md)
+- [创建免费实例OCI](创建免费实例OCI)
 
