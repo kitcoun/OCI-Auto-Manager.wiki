@@ -55,7 +55,7 @@ oci compute image list \
 
 执行此命令，查询操作系统为 Ubuntu 22.04 的所有镜像 ID(`<IMAGE_ID>`)。
 
-注意：实例Id的名称必须包含`aarch64`
+注意：镜像Id的名称必须包含`aarch64`
 
 # 4. 获取 VCN（虚拟云网络）ID
 ```bash
